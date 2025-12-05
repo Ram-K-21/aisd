@@ -1,0 +1,5 @@
+{
+    "files": ["completed_tests.ui","lk.ui","new_tests.ui","main.py","authorization.ui","test.ui","res.qrc","completed_tests.py",
+    "lk.py","new_tests.py","authorization.py","test.py","router.py","animation_user.py","animation_hr.py","test_watch.ui",
+    "test_watch.py","theory.ui","theory.py","load_user.ui","load_user.py","load_test.ui","load_test.py","edit_user.ui","edit_user.py"]
+}

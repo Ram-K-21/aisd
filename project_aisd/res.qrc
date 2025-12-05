@@ -1,0 +1,52 @@
+<RCC>
+    <qresource prefix="/test_img">
+        <file>user_50.png</file>
+        <file>checked_circle.png</file>
+        <file>unchecked_circle.png</file>
+        <file>arrow_left.png</file>
+        <file>arrow_right.png</file>
+    </qresource>
+    <qresource prefix="/authorization_img">
+        <file>error.png</file>
+        <file>information.png</file>
+    </qresource>
+    <qresource prefix="/completed_test_img">
+        <file>menu.png</file>
+        <file>arrow(b).png</file>
+        <file>double_arrow(b).png</file>
+        <file>down_arrow(b).png</file>
+        <file>user_50.png</file>
+    </qresource>
+    <qresource prefix="/new_test_img">
+        <file>menu.png</file>
+        <file>arrow(b).png</file>
+        <file>double_arrow(b).png</file>
+        <file>down_arrow(b).png</file>
+        <file>user_50.png</file>
+    </qresource>
+    <qresource prefix="/lk_img">
+        <file>menu.png</file>
+        <file>arrow(b).png</file>
+        <file>double_arrow(b).png</file>
+        <file>down_arrow(b).png</file>
+        <file>user_105.png</file>
+        <file>user_50.png</file>
+    </qresource>
+    <qresource prefix="/load_user_img">
+        <file>arrow(g).png</file>
+        <file>double_arrow(g).png</file>
+        <file>down_arrow(g).png</file>
+        <file>menu.png</file>
+        <file>user_150.png</file>
+        <file>user_50.png</file>
+    </qresource>
+    <qresource prefix="/load_test_img">
+        <file>arrow(g).png</file>
+        <file>checked_square.png</file>
+        <file>double_arrow(g).png</file>
+        <file>down_arrow(g).png</file>
+        <file>menu.png</file>
+        <file>unchecked_square.png</file>
+        <file>user_50.png</file>
+    </qresource>
+</RCC>
